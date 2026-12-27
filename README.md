@@ -347,3 +347,7 @@ If you use SmartCampus or its benchmark results, please cite it ([`CITATION.cff`
 ## License
 
 Released under the [MIT License](LICENSE) © 2025 Satvik Praveen.
+
+---
+
+If this was useful, a star helps others find it.
